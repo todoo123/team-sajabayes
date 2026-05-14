@@ -1,0 +1,43 @@
+# ───── OS / 에디터 ─────
+.DS_Store
+**/.DS_Store
+.Rhistory
+.Rapp.history
+.RData
+*.Rproj.user
+
+# ───── Python ─────
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ───── 비밀 키 ─────
+03_service/.streamlit/secrets.toml
+
+# ───── 원본 데이터 (대용량, 비공개) ─────
+data/raw/
+
+# ───── 전처리 데이터 (대용량) — 인접 행렬만 추적 ─────
+data/processed/*
+!data/processed/seoul_adj_matrix_1.csv
+!data/processed/seoul_adj_matrix_2.csv
+
+# ───── 모델 산출물 (대용량 바이너리) ─────
+results/models/
+results/tables/fit_gu_samples.csv
+
+# ───── 컴파일된 Stan 바이너리 ─────
+02_modeling/stan/amount_layer_only
+02_modeling/stan/exposure_conversion_amount_layer
+02_modeling/stan/exposure_conversion_layer
+02_modeling/stan/exposure_layer
+02_modeling/stan/total_field_only
+02_modeling/stan/*.hpp
+
+# ───── 대용량 / 중간 산출 그림 ─────
+results/figures/by_day/
+results/figures/*.zip
+
+# ───── Claude Code ─────
+.claude/
