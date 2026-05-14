@@ -25,7 +25,6 @@
 
 | 경로 | 설명 |
 | --- | --- |
-| `docs/` | 최종 발표자료 |
 | `data/raw/` | 원본 APP / LBS / PAY 데이터 *(비공개, git 제외)* |
 | `data/processed/` | 전처리 산출물 *(대용량 git 제외, 인접 행렬만 추적)* |
 | `01_preprocessing/` | EDA, 데이터 증강, 결제 위치 보간 |
@@ -38,6 +37,7 @@
 | `results/figures/` | 분석 그림 (heatmap, trace plot 등) |
 | `results/tables/` | 모델 추정 결과 요약 테이블 |
 | `results/models/` | 모델 적합 결과 객체 *(대용량 git 제외)* |
+| `results/최종발표자료_사자베이즈.pdf` | 최종 발표자료 |
 
 ---
 
